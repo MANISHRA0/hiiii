@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Spoorthi ❤️</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Roboto', sans-serif;
+        background: linear-gradient(to bottom, #ffe6f0, #fff0f5);
+        overflow-x: hidden;
+        color: #4b0033;
+        position: relative;
+    }
+    .container {
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 30px;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 25px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        position: relative;
+        overflow: hidden;
+        z-index: 2;
+    }
+    h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 3em;
+        margin-bottom: 20px;
+        color: #ff3366;
+        text-align: center;
+    }
+    p {
+        font-size: 1.2em;
+        margin: 20px 0;
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 1s ease-out;
+        z-index: 2;
+        position: relative;
+    }
+    .highlight {
+        font-weight: bold;
+        color: #ff0066;
+    }
+    .floating {
+        position: absolute;
+        font-size: 2em;
+        animation: float 8s linear infinite;
+        pointer-events: none;
+    }
+    @keyframes float {
+        0% {transform: translateY(100vh) translateX(0); opacity: 1;}
+        100% {transform: translateY(-50vh) translateX(50px); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+<div class="container">
+    <h1>For Spoorthi ❤️</h1>
+    <p>Through the Konkan rails, my journey flows 🚂🏞️</p>
+    <p>Rivers shimmer 🌊, mountains rise ⛰️</p>
+    <p>Fields stretch green 🌿, skies open wide ☀️</p>
+    <p>Yet my heart feels empty inside 💔</p>
+    <p>A rare peacock spreads its vibrant hues 🦚</p>
+    <p>Reminding me of your long, thick hair 💁‍♀️</p>
+    <p>A waterfall, strong yet graceful 🌊</p>
+    <p>Reflects the curves I admire in you 💖</p>
+    <p>If I had access to the loco pilot 🚂</p>
+    <p>I’d have asked him to speed this train 💨</p>
+    <p>Just to reach you faster and hold you in my arms ❤️🤗</p>
+    <p>The birds singing across the skies 🐦</p>
+    <p>Echo the sweetness of your gentle voice 🎶</p>
+    <p>But all this beauty pales in comparison</p>
+    <p>Because nothing matches you, Spoorthi ✨</p>
+    <p>Each tunnel passed, each echo sung</p>
+    <p>Every rail hums your name along 🚞</p>
+    <p>The rhythm whispers softly and truly…</p>
+    <p>Even the salesmen calling out on the train 📣</p>
+    <p>All I hear is your name, Spoorthi</p>
+    <p>Dialogue kadu, nijam chepthunaa, Spoorthi 🥰 —</p>
+    <p>You’re my sunshine ☀️, my moonlight 🌙, my star ⭐</p>
+    <p>Coming to you now… you have all my desire 💕🔥</p>
+    <p>💖</p>
+    <p>🦚</p>
+    <p>🌊</p>
+    <p>🐦</p>
+    <p>☀️</p>
+    <a href="indexx.html">
+    <button>Go to Index</button>
+</a>
+
+</div>
+<div class="floating" style="left:10%;">💖</div>
+<div class="floating" style="left:30%;">🦚</div>
+<div class="floating" style="left:50%;">🌊</div>
+<div class="floating" style="left:70%;">🐦</div>
+<div class="floating" style="left:85%;">☀️</div>
+<script>
+    const paragraphs = document.querySelectorAll('p');
+    function showOnScroll() {
+        paragraphs.forEach(p => {
+            const top = p.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            if(top < windowHeight - 50) {
+                p.style.opacity = 1;
+                p.style.transform = 'translateY(0)';
+            }
+        });
+    }
+    window.addEventListener('scroll', showOnScroll);
+    window.addEventListener('load', showOnScroll);
+</script>
+</body>
+</html>
